@@ -1,0 +1,8 @@
+{
+  "name": "kradan-integration-kit",
+  "version": "1.0.1",
+  "description": "KRADAN Studio integration kit for game studios: SDK, MCP server and onboarding docs (Base Sepolia testnet only)",
+  "scripts": {
+    "test": "node docs/studio-onboarding/sample-server/kradan-test.mjs"
+  }
+}
