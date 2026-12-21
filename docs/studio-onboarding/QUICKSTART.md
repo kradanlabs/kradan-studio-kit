@@ -31,7 +31,7 @@ player client ──(sign-in, signed wallet challenge)──> YOUR GAME SERVER �
 | --- | --- |
 | A trusted game server with HTTPS | Node 22 or 24 for the sample; any language works over HTTP. |
 | A secret manager | For the studio token and game keys (Cloudflare secrets, Vault, a cloud KMS, or at minimum a password manager). |
-| The Studio base URL | Given to you by the KRADAN operator, for example `https://<studio-host>`. All examples use `$STUDIO`. |
+| The Studio base URL | Given to you by the KRADAN operator during onboarding (request a pilot slot at https://github.com/kradanlabs/kradan-studio-kit/issues), for example `https://<studio-host>`. All examples use `$STUDIO`. |
 | A player sign-in system | Wallet linking is attached to your own account system. |
 | Test wallets on Base Sepolia (chain 84532) | MetaMask, Rabby or Coinbase Wallet. Test ETH for gas; Circle test USDC for buying. Never use a wallet that holds real funds. |
 

@@ -8,6 +8,7 @@
 | [VAULT.md](VAULT.md) | Item vault walk-through: export and deposit flows with example calls, the tables to keep, rules that keep an item in one place, and a Base Sepolia test plan |
 | [CHECKLIST.md](CHECKLIST.md) | Acceptance criteria A1 to A11 for the ROADMAP phase 4 exit, and how integration time is measured |
 | [FEEDBACK_TEMPLATE.md](FEEDBACK_TEMPLATE.md) | What the studio sends back |
+| [AGENT_PROMPT.md](AGENT_PROMPT.md) | Copy-paste prompt for a studio's AI agent: reads this kit, configures the MCP server, implements the integration against the Studio API |
 | [MCP.md](MCP.md) | MCP server guide: environment, client configuration, the 25 tools, resources and safety rules, so a studio's AI agent can connect the game |
 | [sample-server/kradan.mjs](sample-server/kradan.mjs) | Reference game-server module (Node), the KRADAN: Frontier pattern |
 | [sample-server/schema.sql](sample-server/schema.sql) | Matching SQLite / Cloudflare D1 tables |

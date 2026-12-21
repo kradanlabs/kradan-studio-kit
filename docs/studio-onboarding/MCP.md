@@ -2,7 +2,7 @@
 
 **Base Sepolia testnet only · test items, no real money.** `kradan-mcp.mjs` wraps the hosted KRADAN Studio HTTP API as a [Model Context Protocol](https://modelcontextprotocol.io) server (stdio transport, JSON-RPC 2.0, one message per line, Node 22 or 24, no dependencies). A studio's developer or AI agent can then register the studio, create a game, collection and keys, record rewards, follow issuance and ownership sync, use the item vault, and read the public market catalog without hand-writing HTTP calls.
 
-It is a thin client: every call goes to the same Studio API and rules described in [QUICKSTART.md](QUICKSTART.md). The SDK behind it is `kradan-sdk.mjs`.
+It is a thin client: every call goes to the same Studio API and rules described in [QUICKSTART.md](QUICKSTART.md). The SDK behind it is `kradan-sdk.mjs`. No Studio host or credential is stored in this repository: the operator gives you the base URL (`https://<studio-host>`) and the studio creates its own token and keys. A copy-paste prompt for the studio's AI agent is in [AGENT_PROMPT.md](AGENT_PROMPT.md).
 
 ## Configure
 
